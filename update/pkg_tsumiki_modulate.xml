@@ -1,43 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <updates>
     <update>
-        <name>Tsumiki. MODulate 1.0.1</name>
+        <name>Tsumiki. MODulate 1.0.2</name>
         <element>pkg_tsumiki_modulate</element>
         <type>package</type>
         <client>site</client>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/tsumiki-labs/modulate/releases/download/v1.0.1/pkg_tsumiki_modulate.v1.0.1.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/tsumiki-labs/modulate/releases/download/v1.0.2/pkg_tsumiki_modulate.v1.0.2.zip</downloadurl>
         </downloads>
         <tags>
             <tag>stable</tag>
         </tags>
         <supported_databases mysql="8.0" mariadb="10.4"/>
         <php_minimum>8.1</php_minimum>
-        <sha256>2f7b748acf462220d2193f24ab4027f7fcfcc9b8b0b6f9c2ca5b3087ab4b2bb8</sha256>
-        <sha384>20497ee3f5531d769f2d1adcb98c03601859cd0bb722cf5d5ae062ee1bb42e67d27e0a2a0c1ca3578df39d75db605719</sha384>
-        <sha512>550d1bc8e2fe89b959b292b98454f455dbb7fcd4e4c2085ce3eab54c3a12bbe95f4935a539b1b877e578058a7f87b389d2ece55e1a03c2e95362212265d1afa3</sha512>
-        <maintainer>Tsumiki. labs</maintainer>
-        <maintainerurl>https://github.com/tsumiki-labs</maintainerurl>
-        <targetplatform name="joomla" version="(5.[4-9]|6.[0-9])"/>
-    </update>
-    <update>
-        <name>Tsumiki. MODulate 1.0.0</name>
-        <element>pkg_tsumiki_modulate</element>
-        <type>package</type>
-        <client>site</client>
-        <version>1.0.0</version>
-        <downloads>
-            <downloadurl type="full" format="zip">https://github.com/tsumiki-labs/modulate/releases/download/v1.0.0/pkg_tsumiki_modulate.v1.0.0.zip</downloadurl>
-        </downloads>
-        <tags>
-            <tag>stable</tag>
-        </tags>
-        <supported_databases mysql="8.0" mariadb="10.4"/>
-        <php_minimum>8.1</php_minimum>
-        <sha256>96c26906e2b4272cd0d7a80651389281b230302b2eaa0c423a52a6dd9637113a</sha256>
-        <sha384>6900e66c067d601f5288f8f381e6900e5d6a458c29a075154e3a53d1070dbbed4d708e25e2f2933499b02a22368b495f</sha384>
-        <sha512>ed32e1c7a4bf86d0f5a4ffef3a3c870ea18f2360e3e285c6e2a0257a0108e153f9bf7647abef8190ef44820db2a2540045468a554561d61e2f7bd088be8865b9</sha512>
+        <sha256>82460896ad2207117b8022c4d4448d233eb75abb5549c79aa6e84bd0bd9073d3</sha256>
+        <sha384>a598238264f5ce1c8cf71b4ab08cbab7963272a249938b5b309cf9e9ee1073390fbe2bdb42c20a9c270559a09aee21de</sha384>
+        <sha512>9fea471bf34cdadc7cd93f0c7003e4c0ba2595447aefb4ae0d727eeaf4fa0ba27db71bce67f55e3839d84d33cbc2b93a46f0a7cc15455cd0c4acfb3be6cfd480</sha512>
         <maintainer>Tsumiki. labs</maintainer>
         <maintainerurl>https://github.com/tsumiki-labs</maintainerurl>
         <targetplatform name="joomla" version="(5.[4-9]|6.[0-9])"/>
